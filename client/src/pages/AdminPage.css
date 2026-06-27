@@ -1,0 +1,216 @@
+.admin-page {
+  min-height: 100vh;
+  background: #0a0a0a;
+  color: #fafafa;
+}
+
+.admin-page__loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  color: #a1a1aa;
+}
+
+.admin-page__main {
+  width: min(1200px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+
+.admin-page__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.admin-page__create-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.1rem;
+  border-radius: 999px;
+  background: #fafafa;
+  color: #0a0a0a;
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.admin-page__create-btn:hover {
+  background: #e4e4e7;
+}
+
+.admin-page__header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.admin-page__manage-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.1rem;
+  border: 1px solid #3f3f46;
+  border-radius: 999px;
+  background: #18181b;
+  color: #fafafa;
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.admin-page__manage-btn:hover {
+  background: #27272a;
+}
+
+.admin-page__badge {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(244, 63, 94, 0.15);
+  color: #fda4af;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.admin-page__header h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+}
+
+.admin-page__header p {
+  margin: 0;
+  color: #a1a1aa;
+}
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.admin-stats__card {
+  padding: 1.25rem;
+  border: 1px solid #27272a;
+  border-radius: 1rem;
+  background: #141414;
+}
+
+.admin-stats__card span {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #71717a;
+  font-size: 0.9rem;
+}
+
+.admin-stats__card strong {
+  font-size: 1.75rem;
+}
+
+.admin-panel {
+  padding: 1.5rem;
+  border: 1px solid #27272a;
+  border-radius: 1rem;
+  background: #141414;
+}
+
+.admin-panel__header {
+  margin-bottom: 1.25rem;
+}
+
+.admin-panel__header h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.25rem;
+}
+
+.admin-panel__header p {
+  margin: 0;
+  color: #71717a;
+  font-size: 0.9rem;
+}
+
+.admin-panel__error {
+  margin: 0 0 1rem;
+  color: #f87171;
+  font-size: 0.9rem;
+}
+
+.admin-table-wrap {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 0.9rem 0.75rem;
+  border-bottom: 1px solid #27272a;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.admin-table th {
+  color: #a1a1aa;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.admin-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.admin-table__badge {
+  display: inline-flex;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.admin-table__badge--admin {
+  background: rgba(244, 63, 94, 0.15);
+  color: #fda4af;
+}
+
+.admin-table__badge--customer {
+  background: rgba(59, 130, 246, 0.15);
+  color: #93c5fd;
+}
+
+.admin-table__delete-btn {
+  padding: 0.45rem 0.75rem;
+  border: 1px solid #3f3f46;
+  border-radius: 999px;
+  background: transparent;
+  color: #fafafa;
+  font-size: 0.82rem;
+}
+
+.admin-table__delete-btn:hover:not(:disabled) {
+  background: #27272a;
+}
+
+.admin-table__delete-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .admin-page__header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-stats {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,94 @@
+.cloudinary-upload {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cloudinary-upload__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.cloudinary-upload__btn,
+.cloudinary-upload__remove-btn {
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.cloudinary-upload__btn {
+  border: none;
+  background: #fafafa;
+  color: #0a0a0a;
+}
+
+.cloudinary-upload__btn:hover:not(:disabled) {
+  background: #e4e4e7;
+}
+
+.cloudinary-upload__btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cloudinary-upload__remove-btn {
+  border: 1px solid #3f3f46;
+  background: transparent;
+  color: #fafafa;
+}
+
+.cloudinary-upload__remove-btn:hover {
+  background: #27272a;
+}
+
+.cloudinary-upload__hint,
+.cloudinary-upload__error {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.cloudinary-upload__hint {
+  color: #71717a;
+}
+
+.cloudinary-upload__error {
+  color: #f87171;
+}
+
+.cloudinary-upload__preview {
+  overflow: hidden;
+  border: 1px solid #3f3f46;
+  border-radius: 12px;
+  background: #0a0a0a;
+}
+
+.cloudinary-upload__preview img {
+  display: block;
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+}
+
+.cloudinary-upload__url {
+  margin: 0;
+  padding: 0.75rem 0.9rem;
+  border-top: 1px solid #27272a;
+  color: #a1a1aa;
+  font-size: 0.78rem;
+  word-break: break-all;
+}
+
+.cloudinary-upload__placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  padding: 1rem;
+  border: 1px dashed #3f3f46;
+  border-radius: 12px;
+  color: #71717a;
+  font-size: 0.9rem;
+  text-align: center;
+}

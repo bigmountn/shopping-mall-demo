@@ -1,0 +1,9 @@
+.order-result-page--failed {
+  --result-accent: #dc2626;
+  --result-accent-soft: #fef2f2;
+  --result-accent-text: #991b1b;
+}
+
+.order-result-page--failed .order-result-page__status-badge {
+  color: var(--result-accent-text);
+}

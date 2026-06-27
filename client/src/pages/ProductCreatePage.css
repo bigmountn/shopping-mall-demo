@@ -1,0 +1,138 @@
+.product-create-page {
+  min-height: 100vh;
+  background: #0a0a0a;
+  color: #fafafa;
+}
+
+.product-create-page__loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  color: #a1a1aa;
+}
+
+.product-create-page__main {
+  width: min(720px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+
+.product-create-page__header {
+  margin-bottom: 1.5rem;
+}
+
+.product-create-page__back {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  color: #a1a1aa;
+  font-size: 0.9rem;
+}
+
+.product-create-page__back:hover {
+  color: #fafafa;
+}
+
+.product-create-page__header h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.product-create-page__header p {
+  margin: 0;
+  color: #a1a1aa;
+}
+
+.product-create-panel {
+  padding: 1.5rem;
+  border: 1px solid #27272a;
+  border-radius: 1rem;
+  background: #141414;
+}
+
+.product-create-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.product-create-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.product-create-form__field label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #d4d4d8;
+}
+
+.product-create-form__field input,
+.product-create-form__field select,
+.product-create-form__field textarea {
+  width: 100%;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid #3f3f46;
+  border-radius: 10px;
+  background: #0a0a0a;
+  color: #fafafa;
+}
+
+.product-create-form__field input:focus,
+.product-create-form__field select:focus,
+.product-create-form__field textarea:focus {
+  outline: 2px solid #52525b;
+  border-color: #52525b;
+}
+
+.product-create-form__field input::placeholder,
+.product-create-form__field textarea::placeholder {
+  color: #71717a;
+}
+
+.product-create-form__error {
+  margin: 0;
+  color: #f87171;
+  font-size: 0.875rem;
+}
+
+.product-create-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.product-create-form__cancel {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.25rem;
+  border: 1px solid #3f3f46;
+  border-radius: 999px;
+  color: #fafafa;
+  font-weight: 600;
+}
+
+.product-create-form__cancel:hover {
+  background: #27272a;
+}
+
+.product-create-form__submit {
+  padding: 0.85rem 1.25rem;
+  border: none;
+  border-radius: 999px;
+  background: #fafafa;
+  color: #0a0a0a;
+  font-weight: 600;
+}
+
+.product-create-form__submit:hover:not(:disabled) {
+  background: #e4e4e7;
+}
+
+.product-create-form__submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
